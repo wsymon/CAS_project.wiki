@@ -1,6 +1,7 @@
 The list: 
 
 FUNCTIONALITY:
+
 -tilesheet highlighting and camera (completed 13/7/25)
 -tileset functionality (ability to select/edit/summon a menu with information for selected tile (and storing changes for later loading)
 -basic title screen to create file (done 18/8/25)
@@ -12,6 +13,7 @@ FUNCTIONALITY:
 -some sort of tutorial system (either seperate scene (if time) or a simply text explanation upon button click in title)
 
 DESIGN:
+
 -a detailed structure for player development (costs/output/time to develop various technologies as well as rounds/subrounds)
 -detailed and sourced information describing each of the technologies and natural resources to player (implemented via tile map interactivity UI)
 -(sprite art for tile map and UI)
