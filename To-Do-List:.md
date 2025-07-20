@@ -1,4 +1,5 @@
-The list:
+The list: 
+
 FUNCTIONALITY:
 -tilesheet highlighting and camera (completed 13/7/25)
 -tileset functionality (ability to select/edit/summon a menu with information for selected tile (and storing changes for later loading)
