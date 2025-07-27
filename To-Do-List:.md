@@ -8,10 +8,12 @@ FUNCTIONALITY:
 
 -basic title screen to create file (done 18/8/25)
 
+-deleting, refreshing file search, displaying existing files, and finding way to inform next scene of desired player file in UI (done 27/7)
+
 -player files (to commit tileset changes to and store values (credits/rounds/research points)
        (seperate files for tileset changes, changes in research/development values, and for player data (name/credits/time (done 18/7/25))
 
--a "user" file with unlocks for different title screens (and music tracks if time) that notes global player information
+-a "user" file with unlocks for different title screens (and music tracks if time) that notes global player information (framework done 27/7)
 
 -round functionality, credit system, research system (integrated with player file)
 
