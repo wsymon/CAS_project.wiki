@@ -4,7 +4,10 @@ FUNCTIONALITY:
 
 -tilesheet highlighting and camera (completed 13/7/25)
 
--tileset functionality (ability to select/edit/summon a menu with information for selected tile (and storing changes for later loading)
+-tilemap functionality (ability to select/edit/summon a menu with information for selected tile (and storing changes for later loading)
+       UI for tile information and associated logic with highlighting tiles and collecting info (done 24/9/25)
+       Global UI for round, credits, seq, output, ect
+       UI pop-up for editing tiles (w/ system for base tiles showing viable tiles for that location)
 
 -basic title screen to create file (done 18/8/25)
 
@@ -16,7 +19,9 @@ FUNCTIONALITY:
 -a "user" file with unlocks for different title screens (and music tracks if time) that notes global player information (framework done 27/7)
 
 -round functionality, credit system, research system (integrated with player file)
-
+       Collection of changed files and storing within player file 
+       Calculations of output/credit cost (difference between rounds) and seq and link to 'end round' / completion / failure screens
+      
 -UI ingame (showing research options and fields, round numbers, credits, ect.)
        -UI art, functionality and animations for title screen completed 28/8/25
 
