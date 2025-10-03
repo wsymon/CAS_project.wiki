@@ -7,7 +7,7 @@ FUNCTIONALITY:
 -tilemap functionality (ability to select/edit/summon a menu with information for selected tile (and storing changes for later loading)
        UI for tile information and associated logic with highlighting tiles and collecting info (done 24/9/25)
        Global UI for round, credits, seq, output, ect
-       UI pop-up for editing tiles (w/ system for base tiles showing viable tiles for that location)
+       UI pop-up for editing tiles (w/ system for base tiles showing viable tiles for that location) (display + conditioning done 3/10/25)
 
 -basic title screen to create file (done 18/8/25)
 
@@ -25,11 +25,11 @@ FUNCTIONALITY:
 -UI ingame (showing research options and fields, round numbers, credits, ect.)
        -UI art, functionality and animations for title screen completed 28/8/25
 
--some sort of tutorial system (either seperate scene (if time) or a simply text explanation upon button click in title)
+-some sort of tutorial system (text) (functionality done (without art/writing 3/10/25)
 
 DESIGN:
 
--a detailed structure for player development (costs/output/time to develop various technologies as well as rounds/subrounds)
+-a detailed structure for player development (costs/output/time to develop various technologies as well as rounds)
 
 -detailed and sourced information describing each of the technologies and natural resources to player (implemented via tile map interactivity UI)
 
