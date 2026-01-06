@@ -20,12 +20,12 @@ FUNCTIONALITY:
 
 -round functionality, credit system, research system (integrated with player file) (16/12/25)
        Collection of changed files and storing within player file (16/12/25)
-       Calculations of output/credit cost (difference between rounds) and seq and link to 'end round' (completed framework 16/12/25, 
+       Calculations of output/credit cost (difference between rounds) and seq and link to 'end round' (completed framework 16/12/25)
       
 -UI ingame (showing research options and fields, round numbers, credits, ect.)
-       -UI art, functionality and animations for title screen completed 28/8/25
+       -UI art, functionality and animations for title screen completed 28/8/25 (tidied 6/01/26)
 
--some sort of tutorial system (text) (functionality done (without art/writing 3/10/25)
+-some sort of tutorial system (text) (functionality done (without art/writing 3/10/25) (completed 6/01/26)
 
 DESIGN:
 
@@ -34,12 +34,14 @@ DESIGN:
 -detailed and sourced information describing each of the technologies and natural resources to player (implemented via tile map interactivity UI)
 
 -(sprite art for tile map and UI)
-      Title UI done 28/8/25
-      Map UI: 
+      Title UI done 28/8/25, updated 6/01/26
+      Map UI: done 6/01/26
+      Endings/Round end: 6/01/26
+
 
 -(background art (possibly multiple options to select, 1 clouds/sky (with CO2 levels depending on game progress that unlock), 1 trees, 1 ocean, ect)
 
--music for title, main track for ingame (possibly variation (more heavy/dark) depending on CO2 level and ouput level), perhaps short tracks for the start and end of rounds (consider DST)
+-music for title, main track for ingame (possibly variation (more heavy/dark) depending on CO2 level and ouput level), perhaps short tracks for the start and end of rounds (consider DST) (functionality complete 6/01/26)
 
 -(would be visually nice to have clouds above screen appear depending on zoom level that correspond to CO2 level) 
          (low opacity cloud image stretched in z axis at z = +- max zoom distance)
