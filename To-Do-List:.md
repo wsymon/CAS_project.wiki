@@ -6,7 +6,7 @@ FUNCTIONALITY:
 
 -tilemap functionality (ability to select/edit/summon a menu with information for selected tile (and storing changes for later loading)
        UI for tile information and associated logic with highlighting tiles and collecting info (done 24/9/25)
-       Global UI for round, credits, seq, output, ect 
+       Global UI for round, credits, seq, output, ect  
        UI pop-up for editing tiles (w/ system for base tiles showing viable tiles for that location) (display + conditioning done 3/10/25)
 
 -basic title screen to create file (done 18/8/25)
@@ -45,4 +45,5 @@ DESIGN:
 
 -(would be visually nice to have clouds above screen appear depending on zoom level that correspond to CO2 level) 
          (low opacity cloud image stretched in z axis at z = +- max zoom distance)
+
 
